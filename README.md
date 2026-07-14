@@ -1,80 +1,21 @@
-<h1 align="center">Hi 👋, I'm Krish Agrawal</h1>
-<h3 align="center">B.Tech CSE Student at LNMIIT Jaipur | Aspiring Software Engineer</h3>
+# 💫 About Me:
+<br><br>💻 I'm a Final Year B.Tech Computer Science student at LNMIIT, Jaipur.<br><br>🔬 I'm currently working on Graph Neural Network research and full-stack web development projects.<br><br>🤝 I'm looking to collaborate on Full Stack, AI/ML, and Open Source projects.<br><br>💼 I'm seeking Software Engineering Internships and Full-Time opportunities.<br><br>💬 Ask me about C++, JavaScript, React, Node.js, Express, MongoDB, Machine Learning, and Data Structures & Algorithms.<br><br>⚡ Fun fact: I enjoy solving coding problems and building practical software applications.
 
-## 👨‍💻 About Me
 
-- 🎓 Pursuing B.Tech in Computer Science & Engineering at LNMIIT Jaipur
-- 🌱 Currently learning Full-Stack Development, Machine Learning, and AI
-- 💡 Interested in Software Engineering, Data Structures & Algorithms, and Artificial Intelligence
-- 💬 Ask me about C++, Python, JavaScript, React, Node.js, Express.js, MongoDB, and DSA
-- 📫 Reach me at: krishagrawal98275@gmail.com
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_krish.agrawal_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/krishagrawal18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishagrawal98275@gmail.com) 
 
----
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=krishagrawal1805&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=krishagrawal1805&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=krishagrawal1805&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🛠️ Tech Stack
-
-**Languages**
-- C++
-- Python
-- JavaScript
-- SQL
-
-**Frontend**
-- React.js
-- HTML
-- CSS
-
-**Backend**
-- Node.js
-- Express.js
-
-**Databases**
-- MongoDB
-- MySQL
-
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Postman
-
-**AI / ML**
-- Scikit-Learn
-- PyTorch
-- Machine Learning
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
+[![](https://komarev.com/ghpvc/?username=krishagrawal1805&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🚀 Projects
-
-### 🌐 Translatify
-Text translation web application built using React and Express with API integration.
-
-### 🩺 Diabetes Prediction
-Machine learning project for diabetes prediction using classification algorithms.
-
-### 📅 Smart Scheduler
-Academic timetable and scheduling application.
-
-### 🤖 AI Summarizer
-AI-powered text summarization application.
-
-### 🎬 Auto Captions
-Automatic caption generation project for multimedia content.
-
----
-
-## 📚 Currently Learning
-
-- Data Structures & Algorithms
-- Machine Learning
-- Deep Learning
-- Full-Stack Development
-
----
-
-## 🤝 Connect With Me
-
-- GitHub: https://github.com/krishagrawal1805
-- LinkedIn: https://linkedin.com/in/krishagrawal18
-- Email: krishagrawal98275@gmail.com
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
